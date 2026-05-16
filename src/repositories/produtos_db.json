@@ -1,0 +1,26 @@
+[
+    {
+        "id": 101,
+        "nome": "Teclado Mec\u00e2nico",
+        "preco": 250.0,
+        "quantidade": 7
+    },
+    {
+        "id": 102,
+        "nome": "Mouse Gamer",
+        "preco": 120.0,
+        "quantidade": 24
+    },
+    {
+        "id": 103,
+        "nome": "Mem\u00f3ria SSD 1 TB",
+        "preco": 700.0,
+        "quantidade": 25
+    },
+    {
+        "id": 104,
+        "nome": "Headset Gamer",
+        "preco": 150.0,
+        "quantidade": 8
+    }
+]
