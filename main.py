@@ -9,7 +9,7 @@ def exibir_menu():
     print("5. Sair do Sistema")
 
 def main():
-    banco = Produtos("produtos_db.json")
+    banco = Produtos("src/repositories/produtos_db.json")
     
     while True:
         exibir_menu()
