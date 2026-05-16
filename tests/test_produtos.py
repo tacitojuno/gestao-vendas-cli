@@ -1,4 +1,4 @@
-from produtos import Produtos
+from src.repositories.produtos import Produtos
 import os
 import json
 
@@ -37,13 +37,13 @@ def test_cadastrar_produto_entradas_invalidas():
         os.remove(nome_temporario)
 
 def test_buscar_produto():
-    banco = Produtos("produtos_db.json")
+    banco = Produtos("src/repositories/produtos_db.json")
 
     produto = banco.buscar_produto(101)
     assert produto["nome"] == "Teclado Mecânico"
 
 def test_buscar_produto_inexistente():
-    banco = Produtos("produtos_db.json")
+    banco = Produtos("src/repositories/produtos_db.json")
 
     produto = banco.buscar_produto(999)
     assert produto is None

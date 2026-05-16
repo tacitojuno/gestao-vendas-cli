@@ -1,8 +1,8 @@
 import pytest
 import json
 import os
-from produtos import Produtos
-from vendas import processar_venda, calcular_total_venda
+from src.repositories.produtos import Produtos
+from src.services.vendas import processar_venda, calcular_total_venda
 from unittest.mock import patch
 
 # --- FIXTURES ---
@@ -43,7 +43,7 @@ def banco_com_dados_invalidos():
 
 # --- TESTES DE INTEGRAÇÃO E FRONTEIRA ---
 
-@patch('api_banco.MercadoPagoSimulado.processar_pagamento')
+@patch('src.external.api_banco.MercadoPagoSimulado.processar_pagamento')
 @patch('builtins.input')
 def test_venda_atualiza_arquivo_json(mock_input, mock_api, banco_temporario):
     """Verifica se o arquivo JSON físico é atualizado após a venda"""

@@ -1,4 +1,4 @@
-from api_banco import MercadoPagoSimulado
+from src.external.api_banco import MercadoPagoSimulado
 
 def calcular_total_venda(preco, quantidade, desconto, juros, forma_de_pagamento):
 

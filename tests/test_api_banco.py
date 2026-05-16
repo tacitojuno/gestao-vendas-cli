@@ -1,4 +1,4 @@
-from api_banco import MercadoPagoSimulado
+from src.external.api_banco import MercadoPagoSimulado
 
 def test_processar_pagamento():
     api = MercadoPagoSimulado()

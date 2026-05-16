@@ -1,5 +1,5 @@
 import pytest
-from vendas import calcular_total_venda
+from src.services.vendas import calcular_total_venda
 
 @pytest.mark.parametrize("preco, quantidade, desconto, juros, forma_de_pagamento, resultado_esperado", [
     (100, 2, 0.0, 0.0, "PIX", 190.0),  # Desconto de 5% + Desconto de 10%

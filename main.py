@@ -1,5 +1,5 @@
-from produtos import Produtos
-from vendas import processar_venda
+from src.repositories.produtos import Produtos
+from src.services.vendas import processar_venda
 
 def exibir_menu():
     print("1. Iniciar Nova Venda")
